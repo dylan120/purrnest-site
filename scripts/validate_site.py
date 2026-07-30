@@ -66,7 +66,20 @@ for page in PAGES:
 all_text = "\n".join(page.read_text(encoding="utf-8") for page in PAGES)
 if EXPECTED["email"] not in all_text:
     fail("Verified support email is missing")
-for phrase in ["Restore Purchases", "Delete All Local Data", "iOS 17", "Lifetime Premium"]:
+for phrase in [
+    "Restore Purchases",
+    "Delete All Local Data",
+    "iOS 17",
+    "iOS 26",
+    "Lifetime Premium",
+    "next seven",
+    "AlarmKit",
+    "Apple Clock",
+    "PurrNest Rise",
+    "System Default",
+    "Ringtone and Alerts",
+    "Fifty differentiated",
+]:
     if phrase not in all_text:
         fail(f"Required release fact is missing: {phrase}")
 
@@ -75,4 +88,3 @@ if not css.is_file() or "prefers-reduced-motion" not in css.read_text(encoding="
     fail("Responsive/reduced-motion stylesheet is missing")
 
 print("PurrNest site validation passed: 3 pages, verified facts, links, privacy, and support guidance.")
-
