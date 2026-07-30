@@ -1,6 +1,6 @@
 # PurrNest Site
 
-Zero-dependency static product, privacy, and support pages for **PurrNest: Focus & Relax**.
+Zero-dependency static product, privacy, and support pages for **PurrNest: Focus & Relax**, including Morning alarm compatibility, local-data handling, and 50-game/50-scene product scope.
 
 ## Public paths
 
@@ -20,4 +20,3 @@ Open `http://localhost:8080/`. The verified contact is `dylan120liu@gmail.com`, 
 ## Deployment
 
 Publish this directory from a dedicated public repository over HTTPS. After deployment, verify all three public paths without authentication, then record the canonical URLs in `docs/AI_HANDOFF.md` and the PurrNest iOS release manifest before entering them in App Store Connect.
-
