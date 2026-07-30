@@ -1,5 +1,13 @@
 # PurrNest Site AI Handoff
 
+## 2026-07-31 — Morning scope deployed publicly
+
+- Pull request [#1](https://github.com/dylan120/purrnest-site/pull/1) was merged into `main` as merge commit `a78533a7c2545cc0ea6f15ab1ea7a018d720d8b6`.
+- GitHub Pages workflow `pages-build-deployment #2` completed successfully after the merge.
+- Public browser verification passed for the unauthenticated HTTPS routes `https://dylan120.github.io/purrnest-site/`, `https://dylan120.github.io/purrnest-site/privacy/`, and `https://dylan120.github.io/purrnest-site/support/`.
+- The deployed pages were reopened and confirmed to contain the current Morning/AlarmKit compatibility boundary, seven-morning management model, `PurrNest Rise` and `System Default` guidance, 50 differentiated tactile activities, 50 scenes, named Lifetime Premium plans, vacation mode, purchase-restore help, and the verified contact `dylan120liu@gmail.com`.
+- Deployment evidence is being recorded from branch `chore/purrnest-site-deployment-handoff`; no iOS source, simulator, device, Xcode project generation, or shared DerivedData was touched during deployment verification.
+
 ## 2026-07-30 — Morning and 50/50 candidate scope
 
 - Formal project path: `/Users/weijianliu/project/iosapp/purrnest-site`; branch: `feature/purrnest-morning-alarm`; base HEAD: `b9176d9b9637a862a58b06254a4e823ce6240116`.
@@ -9,7 +17,7 @@
 - Management UI now keeps the sole active plan first, Add a plan second, other saved plans last, and exposes independent Rename/Delete actions. Vacation quick lengths 7/14/30/90 days are direct controls, while custom end-date editing remains available.
 - Local `python3 scripts/validate_site.py` passes all three pages after the app management changes. The build-5 distribution IPA and simulator screenshot gates are now complete; publishing this site through the feature-branch PR is the next independent release step. Build 5 upload remains separately blocked by Xcode account authentication.
 - The site does not claim sleep analysis, forced wake tasks, ordinary-notification reliability, Apple Clock import, or medical outcomes.
-- Until the feature-branch PR is merged and GitHub Pages reports a fresh successful build, the public site at `https://dylan120.github.io/purrnest-site/` remains the older scope. After deployment, reopen all three HTTPS routes and record the observed public content here before using the URLs in App Store Connect.
+- Superseded deployment note: the feature-branch PR and public rollout were pending at this point. The 2026-07-31 section above records the completed merge and public verification.
 
 ## 2026-07-29 — Initial App Store support site
 
