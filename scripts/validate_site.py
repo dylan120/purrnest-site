@@ -78,10 +78,17 @@ for phrase in [
     "PurrNest Rise",
     "System Default",
     "Ringtone and Alerts",
-    "Fifty differentiated",
+    "Ten crafted material toys",
+    "seven material toys",
+    "30 photo scenes",
+    "No subscription",
 ]:
     if phrase not in all_text:
         fail(f"Required release fact is missing: {phrase}")
+
+for stale_phrase in ["50 differentiated", "50 tactile", "47 games", "48 scenes", "Bubble Wrap"]:
+    if stale_phrase.lower() in all_text.lower():
+        fail(f"Stale superseded product claim is present: {stale_phrase}")
 
 css = ROOT / "assets/site.css"
 if not css.is_file() or "prefers-reduced-motion" not in css.read_text(encoding="utf-8"):

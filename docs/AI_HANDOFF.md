@@ -1,5 +1,12 @@
 # PurrNest Site AI Handoff
 
+## 2026-08-01 — 10-material-toy scope prepared
+
+- Formal project path: `/Users/weijianliu/project/iosapp/purrnest-site`; branch: `feature/purrnest-ten-toys-site`; base HEAD: `c186b7d04c123789a21a2dfec7bfde6036e519ef`.
+- Updated the product page and README from the superseded 50-game / 47-game / 48-scene language to the current 10 crafted material toys and 32 photo scenes. The free/Premium boundary is now three free toys plus seven Premium toys, two free scenes plus 30 Premium scenes, with the current theme and multiple-alarm benefits and an explicit no-subscription statement.
+- The deterministic site validator now requires the current material-toy and scene facts and rejects the superseded 50/47/Bubble Wrap claims. Privacy and support behavior did not change.
+- Public deployment is not yet recorded in this section. Merge/deploy this branch through the site repository workflow, then reopen `/`, `/privacy/`, and `/support/` over unauthenticated HTTPS and record the workflow/commit evidence here.
+
 ## 2026-07-31 — Morning scope deployed publicly
 
 - Pull request [#1](https://github.com/dylan120/purrnest-site/pull/1) was merged into `main` as merge commit `a78533a7c2545cc0ea6f15ab1ea7a018d720d8b6`.

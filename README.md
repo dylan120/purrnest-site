@@ -1,6 +1,6 @@
 # PurrNest Site
 
-Zero-dependency static product, privacy, and support pages for **PurrNest: Focus & Relax**, including Morning alarm compatibility, local-data handling, and 50-game/50-scene product scope.
+Zero-dependency static product, privacy, and support pages for **PurrNest: Focus & Relax**, including Morning alarm compatibility, local-data handling, 10 crafted material toys, and 32 photo scenes.
 
 ## Public paths
 
