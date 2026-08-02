@@ -78,15 +78,19 @@ for phrase in [
     "PurrNest Rise",
     "System Default",
     "Ringtone and Alerts",
-    "Ten crafted material toys",
-    "seven material toys",
+    "Ten relaxing mini-games",
+    "seven mini-games",
+    "all nine sounds",
+    "six current cat actions",
+    "up to eight additional named Morning plans",
+    "up to eight different alarm times on one date",
     "30 photo scenes",
     "No subscription",
 ]:
     if phrase not in all_text:
         fail(f"Required release fact is missing: {phrase}")
 
-for stale_phrase in ["50 differentiated", "50 tactile", "47 games", "48 scenes", "Bubble Wrap"]:
+for stale_phrase in ["50 differentiated", "50 tactile", "47 games", "48 scenes", "Bubble Wrap", "crafted material toys", "seven material toys"]:
     if stale_phrase.lower() in all_text.lower():
         fail(f"Stale superseded product claim is present: {stale_phrase}")
 
