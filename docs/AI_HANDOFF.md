@@ -1,5 +1,14 @@
 # PurrNest Site AI Handoff
 
+## 2026-08-03 — 工作区目录迁移与独立仓库核验
+
+- 正式项目路径迁移为 `/Users/weijianliu/project/iosapp/sites/purrnest-site`，Git 顶层目录已核对为该路径；下方历史记录中的旧绝对路径仅用于追溯，不再是有效项目入口。
+- 当前最新代码位于 `feature/purrnest-ten-toys-site` 分支 `f23e5f37058fc912ef6a8311c999525507f57b6f`，已合入当前 `origin/main` `9b5787ba96cc15045885392e97af5367e4100a4f`，相对远端主线领先 3 个提交且无落后提交；迁移过程中未执行检出旧版本、重置或覆盖。
+- 本次修正了迁移后的 iOS 权威文档链接；站点页面和产品事实没有因目录治理而改变。
+- 验证命令：`python3 scripts/validate_site.py`、`git diff --check`、`git rev-list --left-right --count origin/main...feature/purrnest-ten-toys-site`、`git rev-parse --show-toplevel`。
+- 待办：必须通过该仓库的 PR 将功能分支合入 `main`，再验证 GitHub Pages 的 `/`、`/privacy/`、`/support/`；禁止强推或用旧 `main` 覆盖功能分支。
+- 旧工作区根仓历史的恢复入口由工作区治理记录统一维护；不得从旧根仓检出覆盖本独立仓库。
+
 ## 2026-08-02 — App Store wording audit synchronized locally
 
 - Formal project path remains `/Users/weijianliu/project/iosapp/purrnest-site`; branch remains `feature/purrnest-ten-toys-site`. The site was compared against the current Build 12 iOS source and `docs/release/APP_STORE_RELEASE_1.0.md` before editing.
